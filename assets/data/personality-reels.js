@@ -117,8 +117,8 @@ window.PERSONALITY_REELS = [
     context: "today is probably not the day but maybe next time 🥡",
     role: "On camera, filmed and edited solo",
     credit: null,
-    stats: { views: null, likes: 1255, comments: 20, shares: null, saves: null },
-    statsAsOf: "2026-10-09"
+    stats: { views: null, likes: 8646, comments: 55, shares: null, saves: null },
+    statsAsOf: "2026-12-13"
   },
   {
     id: "content-1",
@@ -146,8 +146,8 @@ window.PERSONALITY_REELS = [
     context: "damn i need to come to bk more … send some recs over :)",
     role: "On camera, filmed and edited solo",
     credit: null,
-    stats: { views: null, likes: 60, comments: 11, shares: null, saves: null },
-    statsAsOf: "2026-10-09"
+    stats: { views: null, likes: 83, comments: 11, shares: null, saves: null },
+    statsAsOf: "2026-12-13"
   },
   {
     id: "content-3",
