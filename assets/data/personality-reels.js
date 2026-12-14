@@ -51,6 +51,8 @@
  *             preview. The six thumbnails below were saved from each
  *             reel's own TikTok share-card image, then cropped to drop the
  *             blurred letterbox bars.
+ * thumbnailLink Optional boolean; set true to make the thumbnail a linked
+ *             preview with a play overlay.
  * context     One short sentence of real context — the reel's own caption
  *             or on-screen text, not a marketing line.
  * role        One short sentence describing your role on this piece.
@@ -86,22 +88,23 @@ window.PERSONALITY_REELS = [
     context: "Five pieces of advice from someone who goes on more than 10 coffee chats a month.",
     role: "On camera, filmed and edited solo",
     credit: null,
-    stats: { views: null, likes: 561, comments: 13, shares: null, saves: null },
-    statsAsOf: "2026-10-09"
+    stats: { views: null, likes: 2343, comments: 34, shares: null, saves: null },
+    statsAsOf: "2026-12-13"
   },
   {
     id: "networking-2",
     lane: "networking",
-    title: "Let's actually network",
+    title: "miami breed smth else",
     platform: "tiktok",
     contentType: "personal",
-    reelUrl: "https://www.tiktok.com/@annikainnyc/video/7688443514652265759",
+    reelUrl: "https://www.tiktok.com/@annikainnyc/video/7711013866943106335",
     thumbnail: "assets/pictures/personality/networking-2.jpg",
-    context: "i'm serious!! let's chat :)",
+    thumbnailLink: true,
+    context: "miami breed smth else #miami #florida #beach #question #sunny",
     role: "On camera, filmed and edited solo",
     credit: null,
-    stats: { views: null, likes: 87, comments: 21, shares: null, saves: null },
-    statsAsOf: "2026-10-09"
+    stats: { views: null, likes: 1035, comments: 391, shares: null, saves: null },
+    statsAsOf: "2026-12-13"
   },
   {
     id: "networking-3",
@@ -120,16 +123,17 @@ window.PERSONALITY_REELS = [
   {
     id: "content-1",
     lane: "content",
-    title: "2.5 years in NYC",
+    title: "the 1 train could never",
     platform: "tiktok",
     contentType: "personal",
-    reelUrl: "https://www.tiktok.com/@annikainnyc/video/7693600327030902047",
+    reelUrl: "https://www.tiktok.com/@annikainnyc/video/7695496928951340318",
     thumbnail: "assets/pictures/personality/content-1.jpg",
-    context: "lived here for 2.5 years <3 sml for nyc",
+    thumbnailLink: true,
+    context: "the 1 train could never #nyc #columbia #morningsideheights #fall #nyu",
     role: "On camera, filmed and edited solo",
     credit: null,
-    stats: { views: null, likes: 177, comments: 5, shares: null, saves: null },
-    statsAsOf: "2026-10-09"
+    stats: { views: null, likes: 407, comments: 5, shares: null, saves: null },
+    statsAsOf: "2026-12-13"
   },
   {
     id: "content-2",
@@ -148,15 +152,16 @@ window.PERSONALITY_REELS = [
   {
     id: "content-3",
     lane: "content",
-    title: "Union Square, feeling blessed",
+    title: "i’ve felt claustrophobic in the train but never on the platform",
     platform: "tiktok",
     contentType: "personal",
-    reelUrl: "https://www.tiktok.com/@annikainnyc/video/7675886469252255007",
+    reelUrl: "https://www.tiktok.com/@annikainnyc/video/7695045160069090590",
     thumbnail: "assets/pictures/personality/content-3.jpg",
-    context: "i love you nyc",
+    thumbnailLink: true,
+    context: "i’ve felt claustrophobic in the train but never on the platform lmao #mta #subway #train #transit #nyc if you were also on this platform lol gg",
     role: "On camera, filmed and edited solo",
     credit: null,
-    stats: { views: null, likes: 126, comments: 2, shares: null, saves: null },
-    statsAsOf: "2026-10-09"
+    stats: { views: null, likes: 467, comments: 16, shares: null, saves: null },
+    statsAsOf: "2026-12-13"
   }
 ];

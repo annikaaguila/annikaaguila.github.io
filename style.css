@@ -773,6 +773,45 @@
     object-fit: cover;
     background: #0d0c0a;
   }
+  .flowstage-reel-link {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    overflow: hidden;
+  }
+  .flowstage-reel-link img {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 20% center;
+  }
+  .flowstage-reel-link::before,
+  .flowstage-reel-link::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .flowstage-reel-link::before {
+    z-index: 1;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: rgba(23, 21, 18, 0.62);
+  }
+  .flowstage-reel-link::after {
+    z-index: 2;
+    left: calc(50% + 3px);
+    border-top: 13px solid transparent;
+    border-bottom: 13px solid transparent;
+    border-left: 19px solid #fff;
+  }
+  .flowstage-reel-link:focus-visible { outline: 2px solid #f4efe2; outline-offset: -4px; }
   .video-empty { display: none; }
   .reel-video-slot.failed .reel-video { display: none; }
   .reel-video-slot.failed .video-empty {
@@ -1159,6 +1198,37 @@
     position: absolute;
     inset: 0;
   }
+  .personality-preview-link {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    overflow: hidden;
+  }
+  .personality-preview-link img { z-index: 0; pointer-events: none; }
+  .personality-preview-link::before,
+  .personality-preview-link::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .personality-preview-link::before {
+    z-index: 1;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: rgba(23, 21, 18, 0.62);
+  }
+  .personality-preview-link::after {
+    z-index: 2;
+    left: calc(50% + 3px);
+    border-top: 13px solid transparent;
+    border-bottom: 13px solid transparent;
+    border-left: 19px solid #fff;
+  }
+  .personality-preview-link:focus-visible { outline: 2px solid #f4efe2; outline-offset: -4px; }
   .personality-media.is-placeholder {
     background: repeating-linear-gradient(
       135deg,

@@ -116,7 +116,18 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'Intersect
         img.alt = item.title || 'Reel preview';
         img.loading = 'lazy';
         img.decoding = 'async';
-        media.appendChild(img);
+        if (item.thumbnailLink) {
+          var previewLink = document.createElement('a');
+          previewLink.className = 'personality-preview-link';
+          previewLink.href = item.reelUrl;
+          previewLink.target = '_blank';
+          previewLink.rel = 'noopener';
+          previewLink.setAttribute('aria-label', 'Watch ' + (item.title || 'reel') + ' on ' + (PLATFORM_LABEL[item.platform] || 'the original platform'));
+          previewLink.appendChild(img);
+          media.appendChild(previewLink);
+        } else {
+          media.appendChild(img);
+        }
       } else {
         var noThumb = document.createElement('p');
         noThumb.className = 'personality-placeholder-text';
